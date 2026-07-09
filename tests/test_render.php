@@ -22,6 +22,7 @@ $grid = dc_markup($gridFull);
 assert(strpos($grid, 'dc-grid') !== false);
 assert(strpos($grid, 'dc-carousel') === false);
 assert(substr_count($grid, 'dc-item') === 2);                    // dua kartu
+assert(substr_count($grid, 'font-size:0.8rem') === 2);           // judul dikecilkan inline per kartu
 assert(strpos($grid, 'index.php?p=show_detail&id=12') !== false);
 assert(strpos($grid, 'Buku &lt;A&gt; &amp; &quot;B&quot;') !== false); // judul di-escape
 assert(strpos($grid, 'images/default/image.png') !== false);     // fallback cover item ke-2

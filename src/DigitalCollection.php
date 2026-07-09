@@ -179,7 +179,7 @@ class DigitalCollection
              . '<a href="index.php?p=show_detail&id=' . $id . '" class="card border-0 hover:shadow cursor-pointer text-decoration-none h-full">'
              . '<div class="card-body">'
              . '<div class="card-image fit-height"><img src="' . $cover . '" class="img-fluid" loading="lazy"></div>'
-             . '<div class="card-text mt-2 text-grey-darker">' . $title . '</div>'
+             . '<div class="card-text mt-2 text-grey-darker" style="font-size:0.8rem;line-height:1.3;">' . $title . '</div>'
              . '</div></a></div>';
     }
 
