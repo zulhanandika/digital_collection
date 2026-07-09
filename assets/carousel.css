@@ -1,0 +1,53 @@
+.digital-collection-section .subtitle-section { display: block; }
+.digital-collection-section .dc-grid { display: flex; flex-wrap: wrap; }
+
+/* Ukuran judul kartu koleksi digital dibuat kecil & rapi, menyamai kartu
+   koleksi lain (mis. Koleksi Terbaru). */
+.digital-collection-section .card-text {
+    font-size: 0.8rem;
+    line-height: 1.3;
+}
+
+/* Carousel: panah ganti-halaman mengapit koleksi di kiri & kanan; track di
+   tengah untuk geser (scroll) horizontal. */
+.digital-collection-section .dc-carousel {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+.digital-collection-section .dc-track {
+    flex: 1 1 auto;
+    min-width: 0;
+    display: flex;
+    flex-wrap: nowrap;
+    overflow-x: auto;
+    scroll-snap-type: x proximity;
+    -webkit-overflow-scrolling: touch;
+    padding: 4px 0 8px;
+    scrollbar-width: thin;
+}
+.digital-collection-section .dc-track > .dc-item {
+    flex: 0 0 auto;
+    scroll-snap-align: start;
+}
+.digital-collection-section .dc-track.dc-dragging { cursor: grabbing; user-select: none; }
+.digital-collection-section .dc-track:focus { outline: 2px solid rgba(0,0,0,.15); }
+
+.digital-collection-section .dc-nav {
+    flex: 0 0 auto;
+    width: 60px;
+    height: 60px;
+    border: 0;
+    border-radius: 50%;
+    background: #fff;
+    box-shadow: 0 2px 12px rgba(0,0,0,.25);
+    font-size: 38px;
+    line-height: 1;
+    cursor: pointer;
+    color: #333;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    transition: background .15s, opacity .15s;
+}
+.digital-collection-section .dc-nav:hover { background: #f2f2f2; }
